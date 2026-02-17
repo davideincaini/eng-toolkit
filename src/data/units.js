@@ -1,0 +1,148 @@
+export const CATS = {
+  length: {
+    label: "Lunghezza", icon: "↔",
+    units: {
+      mm:  { factor: 0.001, label: "mm" },
+      cm:  { factor: 0.01, label: "cm" },
+      m:   { factor: 1, label: "m" },
+      km:  { factor: 1000, label: "km" },
+      in:  { factor: 0.0254, label: "in" },
+      ft:  { factor: 0.3048, label: "ft" },
+      yd:  { factor: 0.9144, label: "yd" },
+      mi:  { factor: 1609.344, label: "mi" },
+      "μm": { factor: 1e-6, label: "μm" },
+      nm:  { factor: 1e-9, label: "nm" },
+      mil: { factor: 0.0000254, label: "mil" },
+    },
+  },
+  area: {
+    label: "Area", icon: "⬜",
+    units: {
+      "mm²": { factor: 1e-6, label: "mm²" },
+      "cm²": { factor: 1e-4, label: "cm²" },
+      "m²":  { factor: 1, label: "m²" },
+      "in²": { factor: 6.4516e-4, label: "in²" },
+      "ft²": { factor: 0.092903, label: "ft²" },
+      ha:    { factor: 1e4, label: "ha" },
+    },
+  },
+  volume: {
+    label: "Volume", icon: "▣",
+    units: {
+      "mm³": { factor: 1e-9, label: "mm³" },
+      "cm³": { factor: 1e-6, label: "cm³" },
+      "m³":  { factor: 1, label: "m³" },
+      L:     { factor: 0.001, label: "L" },
+      mL:    { factor: 1e-6, label: "mL" },
+      "in³": { factor: 1.6387e-5, label: "in³" },
+      "ft³": { factor: 0.028317, label: "ft³" },
+    },
+  },
+  mass: {
+    label: "Massa", icon: "⚖",
+    units: {
+      mg: { factor: 1e-6, label: "mg" },
+      g:  { factor: 0.001, label: "g" },
+      kg: { factor: 1, label: "kg" },
+      t:  { factor: 1000, label: "t" },
+      oz: { factor: 0.028349, label: "oz" },
+      lb: { factor: 0.453592, label: "lb" },
+    },
+  },
+  force: {
+    label: "Forza", icon: "⟶",
+    units: {
+      N:   { factor: 1, label: "N" },
+      kN:  { factor: 1000, label: "kN" },
+      MN:  { factor: 1e6, label: "MN" },
+      daN: { factor: 10, label: "daN" },
+      kgf: { factor: 9.80665, label: "kgf" },
+      lbf: { factor: 4.44822, label: "lbf" },
+      kip: { factor: 4448.22, label: "kip" },
+    },
+  },
+  pressure: {
+    label: "Pressione", icon: "◈",
+    units: {
+      Pa:      { factor: 1, label: "Pa" },
+      kPa:     { factor: 1000, label: "kPa" },
+      MPa:     { factor: 1e6, label: "MPa" },
+      GPa:     { factor: 1e9, label: "GPa" },
+      bar:     { factor: 1e5, label: "bar" },
+      atm:     { factor: 101325, label: "atm" },
+      psi:     { factor: 6894.76, label: "psi" },
+      ksi:     { factor: 6.89476e6, label: "ksi" },
+      "N/mm²": { factor: 1e6, label: "N/mm²" },
+    },
+  },
+  density: {
+    label: "Densità", icon: "◆",
+    units: {
+      "kg/m³":  { factor: 1, label: "kg/m³" },
+      "g/cm³":  { factor: 1000, label: "g/cm³" },
+      "g/L":    { factor: 1, label: "g/L" },
+      "lb/ft³": { factor: 16.0185, label: "lb/ft³" },
+      "lb/in³": { factor: 27679.9, label: "lb/in³" },
+    },
+  },
+  temperature: {
+    label: "Temp.", icon: "◯", custom: true,
+    units: {
+      "°C": { label: "°C" },
+      "°F": { label: "°F" },
+      K:    { label: "K" },
+    },
+  },
+  energy: {
+    label: "Energia", icon: "⚡",
+    units: {
+      J:       { factor: 1, label: "J" },
+      kJ:      { factor: 1000, label: "kJ" },
+      cal:     { factor: 4.184, label: "cal" },
+      kcal:    { factor: 4184, label: "kcal" },
+      kWh:     { factor: 3.6e6, label: "kWh" },
+      BTU:     { factor: 1055.06, label: "BTU" },
+      "ft·lbf": { factor: 1.35582, label: "ft·lbf" },
+    },
+  },
+  power: {
+    label: "Potenza", icon: "⏻",
+    units: {
+      W:  { factor: 1, label: "W" },
+      kW: { factor: 1000, label: "kW" },
+      MW: { factor: 1e6, label: "MW" },
+      hp: { factor: 745.7, label: "hp" },
+      CV: { factor: 735.499, label: "CV" },
+    },
+  },
+  velocity: {
+    label: "Velocità", icon: "»",
+    units: {
+      "m/s":  { factor: 1, label: "m/s" },
+      "km/h": { factor: 0.27778, label: "km/h" },
+      "ft/s": { factor: 0.3048, label: "ft/s" },
+      mph:    { factor: 0.44704, label: "mph" },
+      kn:     { factor: 0.51444, label: "kn" },
+    },
+  },
+  torque: {
+    label: "Coppia", icon: "↻",
+    units: {
+      "N·m":   { factor: 1, label: "N·m" },
+      "kN·m":  { factor: 1000, label: "kN·m" },
+      "N·mm":  { factor: 0.001, label: "N·mm" },
+      "kgf·m": { factor: 9.80665, label: "kgf·m" },
+      "lbf·ft": { factor: 1.35582, label: "lbf·ft" },
+      "lbf·in": { factor: 0.112985, label: "lbf·in" },
+    },
+  },
+  angle: {
+    label: "Angolo", icon: "∠",
+    units: {
+      rad:  { factor: 1, label: "rad" },
+      deg:  { factor: Math.PI / 180, label: "°" },
+      mrad: { factor: 0.001, label: "mrad" },
+      rev:  { factor: 2 * Math.PI, label: "rev" },
+    },
+  },
+};

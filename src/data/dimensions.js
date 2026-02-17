@@ -1,0 +1,17 @@
+export const DIM_QTY = {
+  "Forza":            { f: "M × a",    d: "M·L·T⁻²",      e: "F=m·a" },
+  "Pressione":        { f: "F / A",    d: "M·L⁻¹·T⁻²",    e: "σ=F/A" },
+  "Energia":          { f: "F × L",    d: "M·L²·T⁻²",     e: "W=F·d" },
+  "Potenza":          { f: "E / t",    d: "M·L²·T⁻³",     e: "P=W/t" },
+  "Densità":          { f: "M / V",    d: "M·L⁻³",         e: "ρ=m/V" },
+  "Velocità":         { f: "L / t",    d: "L·T⁻¹",         e: "v=d/t" },
+  "Accelerazione":    { f: "L / t²",   d: "L·T⁻²",         e: "a=v/t" },
+  "Coppia":           { f: "F × L",    d: "M·L²·T⁻²",     e: "τ=F×r" },
+  "Visc. dinamica":   { f: "P × t",    d: "M·L⁻¹·T⁻¹",    e: "μ" },
+  "Visc. cinematica": { f: "A / t",    d: "L²·T⁻¹",        e: "ν=μ/ρ" },
+  "I area":           { f: "L⁴",       d: "L⁴",             e: "I=bh³/12" },
+  "Cond. termica":    { f: "P/(L·Θ)",  d: "M·L·T⁻³·Θ⁻¹",  e: "k" },
+  "Calore spec.":     { f: "E/(M·Θ)",  d: "L²·T⁻²·Θ⁻¹",   e: "c" },
+  "Tens. superf.":    { f: "F / L",    d: "M·T⁻²",         e: "γ=F/L" },
+  "Deformazione":     { f: "—",        d: "adim.",          e: "ε=ΔL/L" },
+};
