@@ -1,0 +1,18 @@
+<!-- Apri questo file nel browser per generare le icone PNG, poi salvale come icon-192.png e icon-512.png -->
+<canvas id="c192" width="192" height="192"></canvas>
+<canvas id="c512" width="512" height="512"></canvas>
+<script>
+function draw(canvas) {
+  const s = canvas.width, ctx = canvas.getContext('2d');
+  ctx.fillStyle = '#007AFF'; 
+  const r = s * 0.22;
+  ctx.beginPath(); ctx.moveTo(r, 0); ctx.lineTo(s-r, 0); ctx.quadraticCurveTo(s, 0, s, r);
+  ctx.lineTo(s, s-r); ctx.quadraticCurveTo(s, s, s-r, s); ctx.lineTo(r, s);
+  ctx.quadraticCurveTo(0, s, 0, s-r); ctx.lineTo(0, r); ctx.quadraticCurveTo(0, 0, r, 0);
+  ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = `bold ${s*0.5}px -apple-system, sans-serif`;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('Σ', s/2, s*0.52);
+}
+draw(document.getElementById('c192'));
+draw(document.getElementById('c512'));
+</script>
